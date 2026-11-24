@@ -9,4 +9,5 @@
         ],
     },
     'license': 'LGPL-3',
+    'author': 'Abhishek Khant (abhk)',
 }
